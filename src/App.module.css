@@ -1,0 +1,11 @@
+.section{padding:2.5rem 2rem}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.title{font-size:1.4rem;font-weight:700}
+.seeAll{color:#c8a951;font-size:.85rem;font-weight:600;background:none;border:none}
+.tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.tab{padding:.45rem 1.2rem;border-radius:50px;border:1.5px solid #e8e8e8;font-size:.85rem;font-weight:500;background:#fff;transition:all .2s}
+.tab.active{background:#0a3d2e;color:#fff;border-color:#0a3d2e}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+.agentsGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.25rem}
+.footer{background:#0a3d2e;color:rgba(255,255,255,.6);text-align:center;padding:1.5rem;font-size:.85rem;margin-top:2.5rem}
+.footer span{color:#c8a951;font-weight:600}

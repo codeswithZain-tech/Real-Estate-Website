@@ -1,0 +1,9 @@
+.nav{background:#0a3d2e;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:64px;position:sticky;top:0;z-index:100}
+.logo{color:#fff;font-size:1.4rem;font-weight:700}
+.logo span{color:#c8a951}
+.links{display:flex;gap:1.5rem;list-style:none}
+.links a{color:rgba(255,255,255,0.75);font-size:.9rem;text-decoration:none;transition:color .2s}
+.links a:hover{color:#fff}
+.right{display:flex;gap:1rem;align-items:center}
+.right i{color:#fff;font-size:1.2rem;cursor:pointer}
+.btnNav{background:#c8a951;color:#fff;border:none;padding:.45rem 1.2rem;border-radius:8px;font-size:.85rem;font-weight:600}

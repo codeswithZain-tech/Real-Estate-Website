@@ -1,0 +1,18 @@
+.card{background:#fff;border-radius:14px;border:1px solid #e8e8e8;overflow:hidden;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.09)}
+.imgBox{height:180px;display:flex;align-items:center;justify-content:center;position:relative}
+.emoji{font-size:4.5rem}
+.badge{position:absolute;top:10px;left:10px;background:#0a3d2e;color:#fff;font-size:.65rem;font-weight:700;padding:3px 8px;border-radius:6px}
+.featured{background:#c8a951}
+.favBtn{position:absolute;top:10px;right:10px;background:#fff;border:none;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.favBtn i{color:#888;font-size:1rem}
+.favBtn.on i{color:#e53935}
+.info{padding:1rem}
+.price{font-size:1.2rem;font-weight:800;color:#0a3d2e;margin-bottom:2px}
+.title{font-size:.9rem;font-weight:600;margin-bottom:4px}
+.loc{font-size:.78rem;color:#888;display:flex;align-items:center;gap:4px;margin-bottom:.75rem}
+.features{display:flex;gap:1rem;font-size:.78rem;color:#555;border-top:1px solid #e8e8e8;padding-top:.75rem}
+.features span{display:flex;align-items:center;gap:4px}
+.features i{color:#c8a951}
+.btnDetails{width:100%;background:#0a3d2e;color:#fff;border:none;padding:.5rem;border-radius:8px;margin-top:.75rem;font-size:.85rem;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px;transition:background .2s}
+.btnDetails:hover{background:#c8a951}

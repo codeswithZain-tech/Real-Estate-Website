@@ -1,0 +1,14 @@
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --primary:#0a3d2e;
+  --accent:#c8a951;
+  --bg:#f7f6f2;
+  --card:#ffffff;
+  --text:#1a1a1a;
+  --muted:#888;
+  --border:#e8e8e8;
+  --radius:14px;
+}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text)}
+button{cursor:pointer;font-family:inherit}
+a{text-decoration:none;color:inherit}

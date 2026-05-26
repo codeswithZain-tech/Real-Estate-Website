@@ -1,0 +1,10 @@
+.card{background:#fff;border-radius:14px;border:1px solid #e8e8e8;padding:1.25rem;text-align:center;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.avatar{width:64px;height:64px;border-radius:50%;margin:0 auto .75rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:700;color:#fff}
+.name{font-size:.95rem;font-weight:700;margin-bottom:2px}
+.role{font-size:.78rem;color:#888;margin-bottom:.5rem}
+.stats{display:flex;justify-content:center;gap:1.25rem;font-size:.75rem;color:#555;margin-bottom:.75rem}
+.stats div{display:flex;flex-direction:column;align-items:center}
+.stats strong{color:#0a3d2e;font-size:.9rem;display:block}
+.btnContact{width:100%;background:transparent;color:#0a3d2e;border:1.5px solid #0a3d2e;padding:.45rem;border-radius:8px;font-size:.82rem;font-weight:600;transition:all .2s}
+.btnContact:hover{background:#0a3d2e;color:#fff}

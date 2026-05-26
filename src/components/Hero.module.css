@@ -1,0 +1,14 @@
+.hero{background:#0a3d2e;padding:5rem 2rem 3rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;left:-100px;top:-100px;width:500px;height:500px;border-radius:50%;background:rgba(200,169,81,0.07);pointer-events:none}
+.hero h1{color:#fff;font-size:3rem;font-weight:800;line-height:1.1;margin-bottom:1rem}
+.hero h1 span{color:#c8a951}
+.hero p{color:rgba(255,255,255,0.7);font-size:1.05rem;margin-bottom:2rem}
+.searchBox{background:#fff;border-radius:14px;padding:1.25rem 1.5rem;max-width:780px;margin:0 auto 2.5rem;display:flex;gap:1rem;align-items:flex-end;flex-wrap:wrap}
+.field{display:flex;flex-direction:column;gap:4px;flex:1;min-width:130px}
+.field label{font-size:.75rem;color:#888;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.field select{border:1.5px solid #e8e8e8;border-radius:8px;padding:.5rem .75rem;font-size:.9rem;color:#1a1a1a;background:#fafafa;outline:none}
+.btnSearch{background:#0a3d2e;color:#fff;border:none;padding:.65rem 1.75rem;border-radius:10px;font-size:.95rem;font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:6px}
+.stats{display:flex;justify-content:center;gap:3rem}
+.stats>div{display:flex;flex-direction:column;align-items:center}
+.stats span:first-child{color:#fff;font-size:1.6rem;font-weight:800}
+.stats span:last-child{color:rgba(255,255,255,0.55);font-size:.8rem}

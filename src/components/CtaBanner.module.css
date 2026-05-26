@@ -1,0 +1,6 @@
+.banner{margin:0 2rem;background:#0a3d2e;border-radius:18px;padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem}
+.banner h2{color:#fff;font-size:1.8rem;font-weight:800;margin-bottom:.4rem}
+.banner p{color:rgba(255,255,255,.75);font-size:.95rem}
+.btns{display:flex;gap:1rem;flex-shrink:0}
+.btnGold{background:#c8a951;color:#fff;border:none;padding:.75rem 1.75rem;border-radius:10px;font-size:.95rem;font-weight:700}
+.btnOutline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);padding:.75rem 1.75rem;border-radius:10px;font-size:.95rem}
